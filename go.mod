@@ -3,7 +3,7 @@ module github.com/portapps/nextcloud-portable
 go 1.27.0
 
 require (
-	github.com/go-ini/ini v1.67.0
+	github.com/go-ini/ini v1.68.0
 	github.com/portapps/portapps/v3 v3.20.0
 )
 
